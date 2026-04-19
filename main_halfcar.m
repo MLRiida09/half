@@ -54,7 +54,7 @@ acc_pitch = gradient(dtheta, t);
 %% ================= PLOTS =================
 color_blue = [0 0.45 0.74];
 
-% 1?? Front body
+% 1Front body
 figure
 plot(t, zs,'Color',color_blue,'LineWidth',2);
 grid on
@@ -63,7 +63,7 @@ xlabel('Time (s)')
 ylabel('Displacement (m)')
 legend('Nonlinear','Location','best')
 
-% 2?? Rear body
+% 2 Rear body
 figure
 plot(t, zs,'Color',color_blue,'LineWidth',2);
 grid on
@@ -81,7 +81,7 @@ xlabel('Time (s)')
 ylabel('Displacement (m)')
 legend('Nonlinear','Location','best')
 
-% 4?? Rear wheel
+% 4 Rear wheel
 figure
 plot(t, zur,'Color',color_blue,'LineWidth',2);
 grid on
@@ -90,7 +90,7 @@ xlabel('Time (s)')
 ylabel('Displacement (m)')
 legend('Nonlinear','Location','best')
 
-% 5?? Front suspension
+% 5Front suspension
 figure
 plot(t, def_f,'Color',color_blue,'LineWidth',2);
 grid on
@@ -108,7 +108,7 @@ xlabel('Time (s)')
 ylabel('Displacement (m)')
 legend('Nonlinear','Location','best')
 
-% 7?? Pitch acceleration
+% 7 Pitch acceleration
 figure
 plot(t, acc_pitch,'Color',color_blue,'LineWidth',2);
 grid on
@@ -116,14 +116,14 @@ title('Pitch angular acceleration')
 xlabel('Time (s)')
 ylabel('rad/s^2')
 legend('Nonlinear','Location','best')
-% ========= 8?? Road disturbance =========
+% ========= 8 Road disturbance =========
 figure
 plot(t, zf,'k','LineWidth',2);   % black color
 grid on
 title('Road disturbance (front input)')
 xlabel('Time (s)')
 ylabel('Zr (m)')
-legend('Road input','Location','best')% ========= 8?? Road disturbance =========
+legend('Road input','Location','best')% =========  Road disturbance =========
 figure
 plot(t, zf,'k','LineWidth',2);   % black color
 grid on

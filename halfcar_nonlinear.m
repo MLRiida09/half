@@ -1,4 +1,4 @@
-function dx = halfcar_nonlinear(t,x)
+ function dx = halfcar_nonlinear(t,x)
 
 global ms muf mur kf kr ktf ktr bf br a b Iy k_nl v
 
